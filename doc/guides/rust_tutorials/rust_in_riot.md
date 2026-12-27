@@ -139,6 +139,10 @@ the core library for a given target).
 Using the beta or nightly toolchains will work just as well
 if they are selected through rustup's override mechanism.
 
+A Rust toolchain packaged by the distribution works as well,
+if it is recent enough and the distribution also packages
+the core library for the `RUST_TARGET` of the board.
+
 While Rust comes with its own [cargo] dependency tracker for any Rust code,
 it does not attempt to install **system components**.
 To avoid playing the whack-a-mole of installing components whenever an install step fails,
